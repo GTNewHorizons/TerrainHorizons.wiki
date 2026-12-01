@@ -29,7 +29,9 @@ Terrain gets populated after its shape has been fully generated. This population
 ## Future plans
 
 ### Wiki improvements
-There will eventually be dedicated pages for all the big features explaining them in more detail both on a technical level and with images to provide good examples. The project's architecture will be represented with class diagrams and other useful visualizations to make it easier to keep track of everything and find room for improvement. The API improvements section should get dedicated pages too because a long collection of ideas is hard to read and keep track of.
+There will eventually be dedicated pages for all the big features explaining them in more detail both on a technical level and with images to provide good examples.
 
 ### API improvements
-Terrain modifiers need to be reworked into a more flexible system where any mod can add new modifiers for its dimension. It should be possible to have multiple cave shapes within the same layer of a biome but also more precise height restrictions for better performance. Cave shapes should get the ability to adapt to local biome significance. Biome distribution is quite limited right now, an API for more advanced biome distribution which is both flexible and highly customizable will be needed in the future.
+- [Improvements to the underground part of terrain generation](https://github.com/GTNewHorizons/TerrainHorizons/wiki/Better-underground)
+- [More advanced terrain distribution with continents and other huge formations](https://github.com/GTNewHorizons/TerrainHorizons/wiki/Pregeneration)
+- [Detach biomes from terrain](https://github.com/GTNewHorizons/TerrainHorizons/wiki/Terrain-preset-rework)
