@@ -1,4 +1,6 @@
-It is currently really hard to learn for others how this project is structured.
+It is important to understand the architecture of the project in order to contribute in meaningful ways. The diagram below shows the biggest parts of the project. More information about each part can be found on the corresponding pages.
+
+<img width="623" height="202" alt="TH-Layout drawio" src="https://github.com/user-attachments/assets/0dec9dea-682e-4e8d-ab5e-88b387a623ac" />
 
 ### Systems which need diagrams
 - Geologic zone registry
