@@ -5,6 +5,7 @@ It is important to understand the architecture of the project in order to contri
 ### More information
 - [Preset Creation](https://github.com/GTNewHorizons/TerrainHorizons/wiki/Architecture:-Preset-Creation)
 - [Preset Registry](https://github.com/GTNewHorizons/TerrainHorizons/wiki/Architecture:-Preset-Registry)
+- [Terrain Generator](https://github.com/GTNewHorizons/TerrainHorizons/wiki/Architecture:-Terrain-Generator)
 
 ### Systems which need diagrams
 - Geologic zone registry
