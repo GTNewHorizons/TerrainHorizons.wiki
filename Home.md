@@ -1,6 +1,7 @@
 Terrain Horizons is an API for putting together highly capable terrain generators. It is intended to be used with Cubic Chunks. It has a crust ranging from a height of 1024 blocks to -64 blocks. The intended sea level is 0 but can be anything else. There are two mantle layers reaching 256 additional blocks down. The lower limit for block placement currently is -1024.
 
 ## Current set of capabilities
+_See [Project Architecture](https://github.com/GTNewHorizons/TerrainHorizons/wiki/Project-Architecture) for a technical overview of the API._
 
 ### Terrain features
 Terrain is assembled from a collection of terrain features which control a 2D heightmap. These features can be stacked on top of each other to create highly diverse terrain. Each biome gets full control over its terrain and each biome has its own set of terrain features.
