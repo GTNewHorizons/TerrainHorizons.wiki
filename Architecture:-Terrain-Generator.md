@@ -9,7 +9,7 @@ Minecraft's `ChunkProvider` pipeline is used to first generate the terrain and t
 TerrainHorizons uses Cubic Chunks which builds chunks from 16x16x16 cubes. The method `provideCube` is responsible for creating new cubes and generating the correct type of terrain in them. There is a single crust layer and two mantle layers below it.
 
 ### Crust generator
-Generates a heightmap, caves (if provided), and 3D terrain (if provided). Everything is determined by the geologic region (currently handled by biomes, will be reworked). Sharp edges are prevented using terrain blending. Soils, surfaces, and filler materials are generated according to the height of the block. Oceans are supported and can be made of any block at any height. 3D terrain is stacked on top of the heightmap and therefore gets "bent" by it. The ocean surface can also have cracks (might be reworked into a more general purpose system). Intermediary caves can generate at the bottom of the crust which connect to the mantle layer.
+Generates the surface of the world. More information can be found [here](https://github.com/GTNewHorizons/TerrainHorizons/wiki/Architecture:-Crust-Generator).
 
 ### Mantle generator
 Generates a floor and ceiling heightmap to create huge caves. Different types of caves can be defined for the floor and ceiling of a mantle layer. These caves overlap either with the crust or a different mantle layer. Only a single filler block is supported right now per mantle layer.
