@@ -3,7 +3,7 @@ A terrain generator is used to turn the instructions of a terrain preset into ac
 <img width="453" height="543" alt="Terrain-Generator drawio(1)" src="https://github.com/user-attachments/assets/7c9d27fa-7145-4807-8184-81bf5601424e" />
 
 ### ChunkProvider
-Minecraft's `ChunkProvider` pipeline is used to first generate the terrain and then place features onto generatet chunks.
+Minecraft's `ChunkProvider` pipeline is used to first generate the terrain and then place features onto generated chunks.
 
 ### Cube provider
 TerrainHorizons uses Cubic Chunks which builds chunks from 16x16x16 cubes. The method `provideCube` is responsible for creating new cubes and generating the correct type of terrain in them. There is a single crust layer and two mantle layers below it.
